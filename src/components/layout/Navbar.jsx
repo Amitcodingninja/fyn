@@ -46,7 +46,7 @@ const Navbar = () => {
                 <button
                   key={link.href}
                   onClick={() => handleNav(link.href)}
-                  className="px-3 py-2 text-sm text-[#7A7A75] hover:text-[#F4F4EF] hover:bg-[rgba(255,255,255,0.04)] rounded-lg transition-all duration-200 cursor-pointer"
+                  className="px-3 py-2 text-shadow-sky-400 text-[#7A7A75] hover:text-[#F4F4EF] hover:bg-[rgba(255,255,255,0.04)] rounded-lg transition-all duration-200 cursor-pointer"
                 >
                   {link.label}
                 </button>

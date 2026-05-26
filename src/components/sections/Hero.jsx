@@ -70,13 +70,13 @@ const Hero = () => {
               >
                 Get Involved <ArrowRight size={18} />
               </Button>
-              <Button
+              {/* <Button
                 variant="outline"
                 size="lg"
                 onClick={() => handleNav('#about')}
               >
                 Explore Platform
-              </Button>
+              </Button> */}
             </motion.div>
 
             {/* Trust badges */}
